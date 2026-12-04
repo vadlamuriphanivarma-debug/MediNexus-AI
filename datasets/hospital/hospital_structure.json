@@ -1,0 +1,36 @@
+{
+  "name": "MediNexus Demonstration Hospital",
+  "synthetic": true,
+  "floors": [
+    {
+      "id": 0,
+      "name": "Ground \u2014 Emergency & Reception",
+      "file": "floor_0.json"
+    },
+    {
+      "id": 1,
+      "name": "Floor 1 \u2014 Diagnostics & OPD",
+      "file": "floor_1.json"
+    },
+    {
+      "id": 2,
+      "name": "Floor 2 \u2014 Inpatient & Specialty",
+      "file": "floor_2.json"
+    },
+    {
+      "id": 3,
+      "name": "Floor 3 \u2014 ICU & Operating Theatres",
+      "file": "floor_3.json"
+    },
+    {
+      "id": 4,
+      "name": "Floor 4 \u2014 General Wards",
+      "file": "floor_4.json"
+    },
+    {
+      "id": 5,
+      "name": "Floor 5 \u2014 Administration & Storage",
+      "file": "floor_5.json"
+    }
+  ]
+}

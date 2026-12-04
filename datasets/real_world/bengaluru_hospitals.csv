@@ -1,0 +1,7 @@
+hospital_id,name,latitude,longitude,area,source,source_url,operational_data
+H001,St. John's Medical College Hospital,12.9282238,77.6168325,Koramangala / Sarjapur Road,2021 Karnataka government public PDF,https://cdnbbsr.s3waas.gov.in/s3850af92f8d9903e7a4e0559a98ecc857/uploads/2021/03/2021030186.pdf,SIMULATED ONLY
+H002,Sakra World Hospital,12.93222,77.68533,Devarabeesanahalli / Outer Ring Road,OpenStreetMap via Mapcarta,https://mapcarta.com/W631580848,SIMULATED ONLY
+H003,Narayana Multispeciality Hospital HSR,12.915414,77.635008,HSR Layout,Public hospital directory PDF,https://dredge-india.com/files/vidal-hosp-list.pdf,SIMULATED ONLY
+H004,Primus Hospitals HSR,12.916212,77.629655,HSR Layout,Public hospital directory PDF,https://dredge-india.com/files/vidal-hosp-list.pdf,SIMULATED ONLY
+H005,Cloudnine Hospital Bellandur,12.9260308,77.6762463,Bellandur,Public hospital directory PDF,https://dredge-india.com/files/vidal-hosp-list.pdf,SIMULATED ONLY
+H006,Rainbow Children’s Medicare,12.9394767,77.6143005,Bengaluru,2021 Karnataka government public PDF (location needs validation),https://cdnbbsr.s3waas.gov.in/s3850af92f8d9903e7a4e0559a98ecc857/uploads/2021/03/2021030186.pdf,SIMULATED ONLY

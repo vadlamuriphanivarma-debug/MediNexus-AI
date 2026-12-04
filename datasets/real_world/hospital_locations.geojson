@@ -1,0 +1,101 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "H001",
+        "name": "St. John's Medical College Hospital",
+        "area": "Koramangala / Sarjapur Road",
+        "source": "2021 Karnataka government public PDF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6168325,
+          12.9282238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "H002",
+        "name": "Sakra World Hospital",
+        "area": "Devarabeesanahalli / Outer Ring Road",
+        "source": "OpenStreetMap via Mapcarta"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.68533,
+          12.93222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "H003",
+        "name": "Narayana Multispeciality Hospital HSR",
+        "area": "HSR Layout",
+        "source": "Public hospital directory PDF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.635008,
+          12.915414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "H004",
+        "name": "Primus Hospitals HSR",
+        "area": "HSR Layout",
+        "source": "Public hospital directory PDF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.629655,
+          12.916212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "H005",
+        "name": "Cloudnine Hospital Bellandur",
+        "area": "Bellandur",
+        "source": "Public hospital directory PDF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6762463,
+          12.9260308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "H006",
+        "name": "Rainbow Children’s Medicare",
+        "area": "Bengaluru",
+        "source": "2021 Karnataka government public PDF (location needs validation)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6143005,
+          12.9394767
+        ]
+      }
+    }
+  ]
+}

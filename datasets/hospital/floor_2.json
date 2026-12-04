@@ -1,0 +1,94 @@
+{
+  "floor": 2,
+  "name": "Floor 2 \u2014 Inpatient & Specialty",
+  "width": 20,
+  "height": 20,
+  "rooms": [
+    {
+      "id": "201",
+      "name": "Cardiology",
+      "x": 2,
+      "y": 2,
+      "width": 6,
+      "height": 4,
+      "door": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "202",
+      "name": "Neurology",
+      "x": 12,
+      "y": 2,
+      "width": 6,
+      "height": 4,
+      "door": [
+        15,
+        6
+      ]
+    },
+    {
+      "id": "203",
+      "name": "Orthopedics",
+      "x": 2,
+      "y": 10,
+      "width": 6,
+      "height": 4,
+      "door": [
+        5,
+        9
+      ]
+    },
+    {
+      "id": "204",
+      "name": "ICU",
+      "x": 12,
+      "y": 10,
+      "width": 6,
+      "height": 4,
+      "door": [
+        15,
+        9
+      ]
+    },
+    {
+      "id": "205",
+      "name": "General Medicine",
+      "x": 2,
+      "y": 16,
+      "width": 6,
+      "height": 3,
+      "door": [
+        5,
+        15
+      ]
+    },
+    {
+      "id": "206",
+      "name": "Ward A",
+      "x": 12,
+      "y": 16,
+      "width": 6,
+      "height": 3,
+      "door": [
+        15,
+        15
+      ]
+    }
+  ],
+  "elevators": [
+    [
+      10,
+      10
+    ]
+  ],
+  "stairs": [
+    [
+      9,
+      10
+    ]
+  ],
+  "corridor_guide": "Central spine at x=10 and horizontal connector y=8; see walkable/edges from navigation engine",
+  "source": "SYNTHETIC - not a real hospital blueprint"
+}

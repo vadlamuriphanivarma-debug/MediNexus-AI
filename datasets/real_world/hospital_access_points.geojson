@@ -1,0 +1,5 @@
+{
+  "type": "FeatureCollection",
+  "features": [],
+  "note": "No verified emergency entrances supplied. Routing snaps facility coordinates to nearby drivable road nodes; this is an approximation."
+}

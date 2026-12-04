@@ -1,0 +1,12 @@
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+frontend/dist/
+.pytest_cache/
+backend/*.sqlite3
+*.log
+.env
+.env.local
+.medinexus_setup_ok
