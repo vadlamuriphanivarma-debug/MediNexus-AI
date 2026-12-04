@@ -7,6 +7,7 @@
 **Dhanush Naidu - BL.SC.U4AIE25241**
 
 **Keerthan Reddy - BL.SC.U4AIE25208**
+
 MediNexus AI is an educational city-to-hospital emergency-response simulation featuring a modern React dashboard, Leaflet/OpenStreetMap map tiles, publicly published Bengaluru hospital coordinates, a required local OpenStreetMap road graph, custom A* and Dijkstra search, ambulance movement on graph edges, multi-agent hospital resource scheduling, and a six-floor **synthetic** hospital digital twin.
 
 > ⚠ **Educational simulation only.** Not an ambulance dispatch service, triage tool, live traffic feed, or representation of actual hospital capacity. The screenshots in `docs/ui_reference/` are DESIGN REFERENCES; their numbers are not measured results.
